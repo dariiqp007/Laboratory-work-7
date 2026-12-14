@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Кофейня «Тёплая чашка» — ароматный кофе, свежая выпечка и уютные моменты. Откройте для себя любимый вкус и закажите напиток.">
+  <meta name="keywords" content="кофейня, кофе,  coffee, капучино, латте, эспрессо, зерновой кофе, выпечка">
+  <meta name="theme-color" content="#f4dadd">
+  <title>Тёплая чашка — кофе для хорошего дня</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Тёплая чашка — на главную">
+        <span class="brand-mark"><i class="fa-solid fa-mug-hot" aria-hidden="true"></i></span>
+        <span>тёплая<span class="brand-accent">чашка</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+      <nav class="main-nav" aria-label="Главная навигация">
+        <a href="#home">Главная</a>
+        <a href="#about">О кофейне</a>
+        <a href="#menu">Наше меню</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="header-cta" href="#menu">Выбрать кофе <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+  </header>
+
+  <main>
+     <section class="quote-day container" aria-label="Цитата дня о кофе">
+      <div>
+        <p class="quote-label">Цитата дня</p>
+        <blockquote>«Я - не я, если не выпью чашечку кофе»</blockquote>
+      </div>
+    </section>
+    <section class="hero container" id="home">
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=85" alt="Чашка свежесваренного кофе на деревянном столе">
+        <span class="photo-note"><i class="fa-solid fa-heart" aria-hidden="true"></i> Сделано с заботой</span>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Место, где уютно</p>
+        <h1>Маленькая пауза.<br><em>Большое</em> удовольствие.</h1>
+        <p class="hero-text">Свежие зёрна, нежная молочная пенка и аромат, который делает обычный день чуточку теплее.</p>
+        <a class="button button-primary" href="#menu">Найти свой вкус <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        <div class="hero-details">
+          <div><strong>100%</strong><span>любви к кофе</span></div>
+          <div><strong>Каждый день</strong><span>с 8:00 до 22:00</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section container" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> Выбери настроение</p><h2>Наши любимчики</h2></div>
+        <p>Знакомая классика и новые поводы<br class="desktop-only"> заглянуть к нам.</p>
+      </div>
+      <div class="coffee-grid">
+        <article class="coffee-card">
+          <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=700&q=80" alt="Эспрессо в небольшой керамической чашке">
+          <div class="card-body"><div class="card-title"><h3>Эспрессо</h3></div><p>Яркий, насыщенный и честный вкус кофе.</p><a href="https://ru.wikipedia.org/wiki/%D0%AD%D1%81%D0%BF%D1%80%D0%B5%D1%81%D1%81%D0%BE?ysclid=mxbspfs6al824008847" aria-label="Узнать об эспрессо">Подробнее <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+        </article>
+        <article class="coffee-card">
+          <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=700&q=80" alt="Капучино с рисунком на молочной пене">
+          <div class="card-body"><div class="card-title"><h3>Капучино</h3></div><p>Баланс крепкого кофе и воздушного молока.</p><a href="https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BF%D1%83%D1%87%D0%B8%D0%BD%D0%BE?ysclid=mxbsq6g781920551278" aria-label="Узнать о капучино">Подробнее <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+        </article>
+        <article class="coffee-card">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80" alt="Латте в прозрачном стакане">
+          <div class="card-body"><div class="card-title"><h3>Латте</h3></div><p>Мягкий сливочный вкус для долгих разговоров.</p><a href="https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D1%82%D1%82%D0%B5?ysclid=mxbutbytlt498677435" aria-label="Узнать о латте">Подробнее <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+        </article>
+        <article class="coffee-card">
+          <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=80" alt="Холодный кофейный напиток со льдом">
+          <div class="card-body"><div class="card-title"><h3>Айс-кофе</h3></div><p>Освежающий вариант для солнечного дня.</p><a href="https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D0%BB%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D1%84%D0%B5?ysclid=mxbuu7etr2289002197" aria-label="Узнать об айс-кофе">Подробнее <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+        </article>
+        <article class="coffee-card">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=80" alt="Кофе с молочной пеной на столе">
+          <div class="card-body"><div class="card-title"><h3>Флэт уайт</h3></div><p>Бархатная текстура и выразительный характер.</p><a href="https://ru.wikipedia.org/wiki/%D0%A4%D0%BB%D1%8D%D1%82_%D1%83%D0%B0%D0%B9%D1%82?ysclid=mxbuutrov0634342375" aria-label="Узнать о флэт уайте">Подробнее <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+        </article>
+        <article class="coffee-card">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80" alt="Кофейные зёрна и чашка кофе">
+          <div class="card-body"><div class="card-title"><h3>Какао</h3></div><p>Тёплый шоколадный уют в каждой чашке.</p><a href="https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BA%D0%B0%D0%BE_(%D0%BD%D0%B0%D0%BF%D0%B8%D1%82%D0%BE%D0%BA)?ysclid=mxbsonvsp5942380625" aria-label="Узнать о какао">Подробнее <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-band" id="about">
+      <div class="container about-inner">
+        <div class="about-icon"><i class="fa-solid fa-heart" aria-hidden="true"></i></div>
+        <div><p class="eyebrow">Наша философия</p><h2>Хороший кофе начинается<br>с хорошего отношения.</h2></div>
+        <p>Мы выбираем зёрна с интересным характером, бережно раскрываем их вкус и с радостью готовим ваш любимый напиток. Заходите просто так — для нас это уже хороший повод.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container footer-grid">
+      <div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark"><i class="fa-solid fa-mug-hot" aria-hidden="true"></i></span><span>тёплое<span class="brand-accent">зерно</span></span></a><p>Кофе, уют и немного времени для себя.</p></div>
+      <div>
+        <h3>Навигация</h3>
+        <a href="#home">Главная</a>
+        <a href="#about">О кофейне</a>
+        <a href="#menu">Меню</a></div>
+      <div>
+        <h3>Мы рядом</h3>
+        <p>ул. Кофейная, 67</p>
+        <p> Ежедневно, 8:00–21:00</p>
+        <p> +375 (29) 123-69-67</p></div>
+      <div>
+        <h3>Будем на связи</h3>
+        <p>Следите за ароматными новостями</p>
+        <div class="socials">
+          <a href="https://t.me/" aria-label="Telegram"></a>
+          <a href="https://vk.com/" aria-label="ВКонтакте"></a>
+          <a href="https://instagram.com/" aria-label="Instagram"></a>
+        </div>
+      </div>
+    </div>
+    <div class="container copyright">
+      <span >Буглак Дарья 668402</span>
+      <span>С любовью к каждой чашке :)</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
